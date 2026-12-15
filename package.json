@@ -1,0 +1,21 @@
+{
+  "name": "single-server-bot",
+  "version": "2.0.0",
+  "description": "A Discord bot for up to three servers with moderation, tickets, verification, a dashboard, Groq AI and voice announcements.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "cookie-session": "^2.1.0",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "@discordjs/voice": "0.17.0",
+    "opusscript": "^0.0.8",
+    "ffmpeg-static": "^5.2.0"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}
